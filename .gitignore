@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Scraped output (images are too large for git)
+black_rhino_images/
+
+# Claude Code
+.claude/
+memory/
+
+# Logs & temp
+*.log
+_progress.json
+_model_list.json
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
